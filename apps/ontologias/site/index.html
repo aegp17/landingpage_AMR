@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Datos enlazados para ambientes inteligentes</title>
+<meta name="claude:search" content="Implementación interactiva de la tesis doctoral de Ricardo José Dos Santos Guillén (Universidad de Los Andes, 2025) sobre datos enlazados. Simula una ciudad inteligente, un recomendador con lógica dialéctica, una arquitectura de meta-aprendizaje y un generador de ontologías, con sus motores funcionando en el navegador.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&family=Red+Hat+Mono:wght@400;500&family=Red+Hat+Text:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<a class="skip" href="#simulacion">Ir a la simulación</a>
+<header class="top">
+  <div class="wrap">
+    <h1>Datos enlazados para ambientes inteligentes</h1>
+    <p class="byline">Tesis doctoral de <strong>Ricardo José Dos Santos Guillén</strong>. Universidad de Los Andes, Mérida, 2025.</p>
+    <p class="lead">Una ciudad, dos doctores que se contradicen, una fábrica de café y un diccionario que se escribe solo. Cada escena ejecuta de verdad una parte de la tesis.</p>
+  </div>
+</header>
+
+<main>
+<section id="simulacion" class="wrap" aria-label="Simulación">
+  <div id="tabs" class="tabs" role="tablist" aria-label="Escenas"></div>
+  <div id="stage" class="stage" role="tabpanel">
+    <p id="blurb" class="blurb"></p>
+    <div class="controls">
+    <div id="options" class="options"></div>
+    <div class="player">
+      <button type="button" class="btn primary" id="play">Reproducir</button>
+      <button type="button" class="btn" id="step">Un paso</button>
+      <button type="button" class="btn" id="replay">Desde el inicio</button>
+      <label class="field speed"><span>Velocidad</span>
+        <select id="speed"><option value="0.6">Lenta</option><option value="1" selected>Normal</option><option value="2">Rápida</option></select>
+      </label>
+    </div>
+    </div>
+    <div class="boards">
+      <div id="scene" class="board scene"></div>
+      <div class="now">
+        <div class="now-main">
+          <div aria-live="polite">
+            <h2 id="now-title">Cargando</h2>
+            <p id="now-text">Se preparan los datos.</p>
+          </div>
+          <ol id="log" class="log" aria-label="Pasos"></ol>
+          <div id="next"></div>
+        </div>
+        <pre id="now-code" class="code" tabindex="0" aria-label="Contenido del paso"></pre>
+      </div>
+      <div class="board arch">
+        <h2 id="arch-title" class="board-title"></h2>
+        <div id="arch"></div>
+      </div>
+    </div>
+    <div id="cards" class="cards"></div>
+  </div>
+  <noscript><p>La simulación necesita JavaScript. El resumen de la tesis está más abajo.</p></noscript>
+</section>
+
+<section id="logica" class="wrap band">
+  <h2>Razonar con contradicciones</h2>
+  <p class="intro">La lógica clásica solo admite verdadero (T) y falso (F). La lógica dialéctica RM3 añade un tercer valor, B: verdadero y falso a la vez. Con él, una contradicción es un dato más y se puede seguir razonando.</p>
+  <div id="dialectic"></div>
+</section>
+
+<section id="tesis" class="wrap band">
+  <h2>La tesis</h2>
+  <div class="prose">
+    <p>La web está llena de datos que las máquinas no entienden, porque les falta significado y conexión entre sí. La tesis propone usar los datos enlazados como base común para que un ambiente inteligente produzca conocimiento, y suma tres herramientas: aprendizaje automático, meta-aprendizaje y lógica dialéctica.</p>
+    <p><strong>Objetivo general.</strong> Definir una arquitectura computacional que permita la generación de conocimiento usando la técnica de datos enlazados para ambientes inteligentes.</p>
+  </div>
+
+  <h3>Cuatro servicios, cuatro escenas</h3>
+  <div class="scroll"><table class="services">
+    <thead><tr><th scope="col">Servicio del agente LDKA</th><th scope="col">Aporte de la tesis</th><th scope="col">Resultado publicado</th><th scope="col">Dónde verlo</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Recomendar información</th><td>Sistema híbrido que une lógica descriptiva y dialéctica (capítulo 4)</td><td>100 usuarios: precisión 1, exhaustividad 0,75, F1 0,86</td><td><a href="#recomendador">Recomendador</a></td></tr>
+      <tr><th scope="row">Generar modelos</th><td>Arquitectura de meta-aprendizaje con memoria de datos, variables, técnicas y modelos (capítulo 5)</td><td>DBCV 0,93; R² 0,95; exactitud 0,92</td><td><a href="#aprendizaje">Meta-aprendizaje</a></td></tr>
+      <tr><th scope="row">Generar datos</th><td>Datos sintéticos con un autocodificador variacional (capítulo 5)</td><td>Amplía los conjuntos con menos de 2.000 registros</td><td><a href="#aprendizaje">Meta-aprendizaje, experimento 1</a></td></tr>
+      <tr><th scope="row">Aprender ontologías</th><td>AOGS, generador automático de ontologías (capítulo 3)</td><td>F1 medio de 0,89 en COVID y 0,76 en energía</td><td><a href="#ontologias">Ontologías</a></td></tr>
+    </tbody>
+  </table></div>
+  <p class="prose">Los cuatro trabajan juntos en la capa de datos enlazados que la tesis añade a MiSCi, un <em>middleware</em> para ciudades inteligentes. Es la escena de la <a href="#ciudad">ciudad</a>.</p>
+
+  <h3>Qué es de la tesis y qué se completó aquí</h3>
+  <dl class="scope">
+    <div><dt>De la tesis</dt><dd>Las arquitecturas, el orden de los pasos, los axiomas, las reglas de peso, el árbol de decisiones del meta-aprendizaje, el ejemplo de los dos doctores y los valores publicados.</dd></div>
+    <div><dt>Datos del café, del aire y de salud</dt><dd>Los originales no están publicados. Aquí se usan muestras simuladas con las mismas variables principales, y por eso las métricas no son una réplica: se muestran junto a las de la tesis para compararlas.</dd></div>
+    <div><dt>Cuándo dos problemas se parecen</dt><dd>Se mide con el parecido entre los nombres de las variables. Para reutilizar un modelo se exige el 85 %; para reutilizar parámetros o datos, el 60 %. Son valores fijados aquí.</dd></div>
+    <div><dt>Razonador</dt><dd>La tesis usa JGRM3. Esta página tiene uno propio, pequeño, que lee la misma notación y aplica las tablas de RM3.</dd></div>
+    <div><dt>Autocodificador variacional</dt><dd>Es más pequeño que el original para entrenarse en segundos dentro del navegador: 24 nodos y 3 dimensiones latentes, en lugar de 256 y 100.</dd></div>
+    <div><dt>Enlaces a DBpedia</dt><dd>La tesis los busca con DBpedia Spotlight. Aquí salen de una tabla de correspondencias incluida en la página.</dd></div>
+    <div><dt>Axiomas ajustados</dt><dd>Tres ejemplos de lógica dialéctica llevan un cambio pequeño. En dos de ellos, con el texto impreso la conjetura no llega a probarse. Cada ficha explica el suyo.</dd></div>
+  </dl>
+
+  <h3>Lo que sigue abierto</h3>
+  <p class="prose">Entre los trabajos futuros, la tesis pide interfaces para que cualquier persona interactúe con los recomendadores y los generadores de ontologías, y explicaciones claras de cada decisión. Esta página es un primer paso: muestra la consulta, los hechos y la regla detrás de cada resultado. También quedan por explorar la gestión de crisis con lógica dialéctica, el rendimiento a gran escala y las pruebas en entornos reales.</p>
+
+  <h3>Publicaciones</h3>
+  <ul class="papers">
+    <li><span>2025</span><span>Fuentes, Dos Santos, Aguilar y Shi. <cite>Meta-learning Architecture for ACODAT in the Context of Agro-Industrial Production Chains of MSMEs.</cite></span></li>
+    <li><span>2025</span><span>Dos Santos y Aguilar. <cite>An Autonomous Meta-Learning Architecture for Transfer Learning based on Linked Data.</cite></span></li>
+    <li><span>2025</span><span>Dos Santos y Aguilar. <cite>An Explainable Feature Generation Approach for Classification Models Using CNNs.</cite></span></li>
+    <li><span>2024</span><span>Dos Santos y Aguilar. <cite><a href="https://doi.org/10.1007/s13748-024-00328-x" target="_blank" rel="noopener">A synthetic data generation system based on the variational-autoencoder technique and the linked data paradigm.</a></cite> Progress in Artificial Intelligence 13(2).</span></li>
+    <li><span>2023</span><span>Dos Santos y Aguilar. <cite><a href="https://doi.org/10.1111/exsy.13143" target="_blank" rel="noopener">A hybrid recommender system based on description/dialetheic logic and linked data.</a></cite> Expert Systems 40(2).</span></li>
+    <li><span>2023</span><span>González-Eras, Dos Santos y Aguilar. <cite><a href="https://doi.org/10.1007/s40593-021-00286-8" target="_blank" rel="noopener">Evaluation of digital competence profiles using dialetheic logic.</a></cite> Int. Journal of Artificial Intelligence in Education 33(1).</span></li>
+    <li><span>2023</span><span>Dos Santos, Puerto y Aguilar. <cite><a href="https://doi.org/10.1109/CLEI60451.2023.10346110" target="_blank" rel="noopener">Automated Ontology Generator System Based on Linked Data.</a></cite> CLEI 2023.</span></li>
+    <li><span>2022</span><span>Dos Santos, Aguilar y R-Moreno. <cite><a href="https://doi.org/10.1109/CLEI56649.2022.9959918" target="_blank" rel="noopener">A synthetic Data Generator for Smart Grids based on the Variational-Autoencoder Technique and Linked Data Paradigm.</a></cite> CLEI 2022.</span></li>
+    <li><span>2022</span><span>Dos Santos, Puerto y Aguilar. <cite><a href="https://doi.org/10.61799/2216-0388.1213" target="_blank" rel="noopener">Arquitectura para la creación y enriquecimiento automático de ontologías a partir de datos enlazados.</a></cite> Mundo FESC 12(24).</span></li>
+    <li><span>2021</span><span>Dos Santos, Aguilar y Puerto. <cite><a href="https://doi.org/10.1109/CLEI53233.2021.9640223" target="_blank" rel="noopener">A meta-learning architecture based on linked data.</a></cite> CLEI 2021.</span></li>
+    <li><span>2020</span><span>Dos Santos, Aguilar y Rodríguez. <cite><a href="https://doi.org/10.15446/dyna.v87n214.83226" target="_blank" rel="noopener">Middleware MiSCi para ciudades inteligentes extendido con datos enlazados.</a></cite> Dyna 87(214).</span></li>
+    <li><span>2020</span><span>González-Eras, Dos Santos y Aguilar. <cite>Análisis de las contradicciones en las competencias profesionales en los textos digitales usando lógica dialéctica.</cite> RISTI E27.</span></li>
+    <li><span>2019</span><span>Dos Santos, Aguilar y Rodríguez. <cite>Una revisión de la literatura sobre datos enlazados.</cite> Ingeniería al Día 5(1).</span></li>
+  </ul>
+</section>
+</main>
+
+<footer class="wrap foot">
+  <p>Tesis «Estrategias basadas en la técnica de datos enlazados para la generación de conocimiento en ambientes inteligentes». Autor: Ricardo José Dos Santos Guillén. Tutor: Jose Aguilar. Doctorado en Ciencias Aplicadas, Facultad de Ingeniería, Universidad de Los Andes.</p>
+  <p>Datos abiertos: <a href="https://www.dbpedia.org" target="_blank" rel="noopener">DBpedia</a> (CC BY-SA, consulta del 17 de diciembre de 2026), <a href="https://github.com/biswanathdutta/CODO" target="_blank" rel="noopener">CODO</a> (CC BY 4.0), <a href="https://github.com/infectious-disease-ontology-extensions/IDOCOVID19" target="_blank" rel="noopener">IDO-COVID-19</a> (CC BY 3.0) y <a href="https://saref.etsi.org" target="_blank" rel="noopener">SAREF y SAREF4ENER</a> (ETSI).</p>
+</footer>
+<script type="module" src="assets/js/app.js" onerror="document.getElementById('now-title').textContent='No se pudo cargar la simulación';document.getElementById('now-text').textContent='Vuelve a cargar la página.'"></script>
+</body>
+</html>

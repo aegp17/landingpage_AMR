@@ -1,0 +1,11 @@
+{
+  "name": "datos-enlazados",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Implementación interactiva de la tesis «Estrategias basadas en la técnica de Datos Enlazados para la generación de conocimiento en ambientes inteligentes»",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "python3 -m http.server 8012 -d site"
+  }
+}
