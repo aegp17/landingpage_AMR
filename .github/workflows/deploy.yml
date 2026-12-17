@@ -33,6 +33,7 @@ jobs:
         run: |
           cp -R apps/hearth/site dist/hearth-ac5490
           node apps/hearth/scripts/stamp-build.mjs dist/hearth-ac5490 "${GITHUB_SHA::7}" "$(git log -1 --format=%cs)"
+          cp -R apps/ontologias/site dist/d5409217-09ac-4072-a7ef-46da8ac66da1
 
       - uses: actions/upload-pages-artifact@v5
         with:
